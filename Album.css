@@ -1,0 +1,133 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    /* background: linear-gradient(135deg, #1a0d2a, #0d1f33, #1a0d2a); */
+    color: white;
+    background: url('14.jpg') no-repeat center center/cover;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+    background: rgba(0, 0, 0, 0.349);
+    position: fixed;
+    width: 93%;
+    top: 0;
+    z-index: 100;
+}
+
+header .logo {
+    font-size: 22px;
+    /* font-weight: bold; */
+    font-family: serif;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-family: serif;
+    transition: 0.3s;
+}
+
+header nav ul li a:hover {
+    color: #ff66cc;
+}
+
+.account {
+    font-size: 14px;
+    cursor: pointer;
+}
+
+
+.album-section {
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.album-section h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    /* background: linear-gradient(90deg, #ff66cc, #33e6ff, #a633ff);
+    -webkit-background-clip: text; */
+    /* -webkit-text-fill-color: transparent;
+    animation: glowText 4s infinite alternate; */
+}
+
+.album-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 300px));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.album-card {
+    background: rgba(20, 20, 40, 0.9);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(255, 102, 204, 0.3);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.album-card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 0 20px rgba(255, 102, 204, 0.6), 0 0 30px rgba(51, 230, 255, 0.6);
+}
+
+.album-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: 0.4s ease;
+}
+
+.album-card:hover img {
+    transform: scale(1.1);
+}
+
+.album-info {
+    padding: 20px;
+}
+
+.album-info h3 {
+    font-family: 'Tangerine', serif;
+    /* font-size: 48px; */
+    text-shadow: 4px 4px 4px #aaa;
+    font-size: 20px;
+    /* margin-bottom: 8px;
+    color: aqua;
+    font-family: BBH Sans Bogle; */
+    /* background: linear-gradient(90deg, #ff33aa, #33e6ff);
+    -webkit-background-clip: text;
+     -webkit-text-fill-color: transparent; */
+}
+
+.album-info p {
+    font-size: 14px;
+    color: #ccc;
+}
+
+@keyframes glowText {
+    from {
+        text-shadow: 0 0 8px #ff33aa, 0 0 15px #33e6ff;
+    }
+
+    to {
+        text-shadow: 0 0 12px #a633ff, 0 0 25px #ff66cc;
+    }
+}
